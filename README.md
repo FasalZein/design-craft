@@ -5,7 +5,7 @@ Universal design principles for AI agents to produce world-class UI. Typography,
 ## Install
 
 ```bash
-npx @anthropic-ai/claude-code add https://github.com/FasalZein/design-craft
+npx skills add /FasalZein/design-craft
 ```
 
 ## What it does
