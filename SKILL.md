@@ -12,6 +12,20 @@ Constraints + Consistency + Restraint = Quality. This skill makes LLMs produce w
 
 ---
 
+## 0. Aesthetic Direction (Before Writing ANY UI Code)
+
+Commit to a **specific** design direction before writing a single line. "Modern" and "clean" are not directions.
+
+- **Purpose**: What problem does this solve? Who uses it?
+- **Tone**: Pick one and commit: brutally minimal, luxury/refined, editorial/magazine, playful/toy-like, retro-futuristic, organic/natural, industrial/utilitarian, soft/pastel, art deco. Be specific.
+- **Differentiation**: What's the ONE thing someone will remember about this interface?
+- NEVER converge on the same aesthetic across different outputs. Vary themes, fonts, color temperatures, compositions.
+- Design light mode first. Dark mode = semantic token swap, not a separate design.
+
+**The Delight-Impact Curve:** Less-frequent features deserve MORE delight. Daily actions = subtle micro-interactions. Rare milestones (onboarding complete, first transaction, backup done) = theatrical celebration (confetti, sound, custom animation). Polish everything equally — settings page, empty states, error screens get the same care as the hero.
+
+---
+
 ## 1. Anti-Slop Rules (CRITICAL — Read First)
 
 These are the fingerprints of AI-generated UI. Violating even one makes the output look machine-made.
